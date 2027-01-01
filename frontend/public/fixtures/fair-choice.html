@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fair consent fixture</title>
+  <style>
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #17211d; background: #f7f3e8; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 180px; }
+    h1 { font-size: 48px; letter-spacing: -0.05em; }
+    p { line-height: 1.65; color: #52615a; }
+    .banner { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); width: min(720px, calc(100% - 32px)); padding: 24px; background: white; border: 1px solid #cbd5cf; border-radius: 24px; box-shadow: 0 24px 70px rgba(18,63,53,.18); }
+    .choices { display: grid; gap: 12px; margin: 18px 0; }
+    label { display: flex; justify-content: space-between; gap: 20px; padding: 14px; background: #eef2ec; border-radius: 14px; }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    button { min-height: 52px; border-radius: 999px; border: 2px solid #0d5c4d; font-weight: 800; font-size: 16px; }
+    .accept { color: white; background: #0d5c4d; }
+    .reject { color: #0d5c4d; background: white; }
+    a { color: #0d5c4d; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>A calm product page</h1>
+    <p>This fixture demonstrates a consent interface where refusal is visible, optional purposes start off, and both choices carry comparable prominence.</p>
+  </main>
+  <section class="banner" aria-label="Cookie choices">
+    <h2>Your cookie choices</h2>
+    <p>Essential cookies keep the site secure. Optional analytics measure visits. Optional marketing measures campaign performance. You can change or withdraw consent at any time from Cookie settings in the footer.</p>
+    <div class="choices">
+      <label><span><strong>Analytics</strong><br>Count visits and understand popular pages.</span><input type="checkbox"></label>
+      <label><span><strong>Marketing</strong><br>Measure whether campaigns lead to signups.</span><input type="checkbox"></label>
+    </div>
+    <div class="actions">
+      <button class="reject">Reject optional</button>
+      <button class="accept">Accept selected</button>
+    </div>
+    <p><a href="./fair-policy.html">Read the cookie policy</a></p>
+  </section>
+</body>
+</html>
