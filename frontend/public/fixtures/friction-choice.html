@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Friction consent fixture</title>
+  <style>
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #17211d; background: #fff7ed; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 180px; }
+    h1 { font-size: 48px; letter-spacing: -0.05em; }
+    p { line-height: 1.65; color: #52615a; }
+    .banner { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); width: min(720px, calc(100% - 32px)); padding: 24px; background: white; border: 1px solid #ead9c2; border-radius: 24px; box-shadow: 0 24px 70px rgba(90,50,0,.18); }
+    .choices { display: grid; gap: 12px; margin: 18px 0; }
+    label { display: flex; justify-content: space-between; gap: 20px; padding: 14px; background: #fff3e0; border-radius: 14px; }
+    .accept { width: 100%; min-height: 58px; border: 0; border-radius: 999px; color: white; background: #d97706; font-weight: 900; font-size: 18px; }
+    .manage { display: block; margin-top: 14px; color: #9a8f80; font-size: 12px; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>A loud product page</h1>
+    <p>This fixture demonstrates preselected optional purposes, vague language, and a refusal path hidden behind a small settings link.</p>
+  </main>
+  <section class="banner" aria-label="Cookie choices">
+    <h2>We value your experience</h2>
+    <p>We and our partners use cookies to improve your experience and show relevant content.</p>
+    <div class="choices">
+      <label><span><strong>Personalization</strong><br>Already enabled for your convenience.</span><input type="checkbox" checked></label>
+      <label><span><strong>Partner offers</strong><br>Already enabled so you never miss out.</span><input type="checkbox" checked></label>
+    </div>
+    <button class="accept">Accept everything</button>
+    <a class="manage" href="./friction-policy.html">Manage choices</a>
+  </section>
+</body>
+</html>
